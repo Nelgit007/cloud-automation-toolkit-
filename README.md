@@ -20,6 +20,6 @@ cloud-automation-toolkit/
 │   │   ├── public-s3-bucket-audit/
 │   ├── operations/
 │   │   ├── restart-stuck-ecs-tasks/
-│   │   ├── rds-storage-monitor/
+│   │   └── rds-storage-monitor/
 │
-├── README.md
+└── README.md
